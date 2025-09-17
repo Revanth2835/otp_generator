@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple OTP Generator</title>
+</head>
+<body style="background-color: aqua; text-align: center;">
+  <h2>OTP Generator</h2>
+  <button style="width: 136px; height: 3p5x; padding: 5px; background-color: blanchedalmond; border-radius: 20px;" onclick="generateOTP()">Generate OTP</button>
+  <p id="otp"></p>
+
+  <script>
+    function generateOTP() {
+      // Generate random 6-digit number
+      let otp = Math.floor(100000 + Math.random() * 900000);
+      document.getElementById("otp").innerText = "Your OTP is: " + otp;
+    }
+  </script>
+</body>
+</html>
